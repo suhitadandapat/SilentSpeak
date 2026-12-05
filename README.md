@@ -1,5 +1,5 @@
 <div align="center">
-# 🤟 SilentSpeak
+#🤟 SilentSpeak
  
 ### Small gestures. Meaningful communication.
  
@@ -13,7 +13,7 @@ A wearable, offline **gesture-to-voice** assistive device that turns simple wris
 ![Status](https://img.shields.io/badge/Status-Prototype-yellow)
  
 </div>
----
+
  
 ## 📖 Table of Contents
  
@@ -43,17 +43,6 @@ Many people who cannot speak clearly know exactly what they want to say. What th
 **SilentSpeak** is a small wrist-worn prototype that tries a simpler idea: tilt your wrist, and the device speaks for you. Built around the **Seeed Studio XIAO ESP32-S3**, it reads wrist orientation from an IMU, recognises four deliberate tilt gestures, and plays a stored voice phrase through a speaker. A separate long-press on a touch pad raises a loud **emergency alert**.
  
 Everything runs **on the device**. There is no internet, no cloud, no phone and no machine-learning model.
- 
----
- 
-## 🎬 Demo
- 
-> 📸 *Add your photos / GIFs here.*
->
-> ```markdown
-> ![SilentSpeak prototype](docs/prototype.jpg)
-> ![Demo](docs/demo.gif)
-> ```
  
 ---
  
