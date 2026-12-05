@@ -1,19 +1,19 @@
-<div align="center">
-#🤟 SilentSpeak
+<h1 align="center">🤟 SilentSpeak</h1>
  
-### Small gestures. Meaningful communication.
+<h3 align="center">Small gestures. Meaningful communication.</h3>
  
-A wearable, offline **gesture-to-voice** assistive device that turns simple wrist tilts into spoken sentences, for people who find it hard to speak.
- 
-![Platform](https://img.shields.io/badge/Platform-ESP32--S3-blue)
-![Framework](https://img.shields.io/badge/Framework-Arduino-00979D)
-![Language](https://img.shields.io/badge/Language-C%2B%2B-blue)
-![RTOS](https://img.shields.io/badge/RTOS-FreeRTOS-orange)
-![Operation](https://img.shields.io/badge/Operation-100%25%20Offline-green)
-![Status](https://img.shields.io/badge/Status-Prototype-yellow)
- 
-</div>
-
+<p align="center">
+A wearable, offline <b>gesture-to-voice</b> assistive device that turns simple wrist tilts into spoken sentences, for people who find it hard to speak.
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-ESP32--S3-blue" alt="Platform">
+  <img src="https://img.shields.io/badge/Framework-Arduino-00979D" alt="Framework">
+  <img src="https://img.shields.io/badge/Language-C%2B%2B-blue" alt="Language">
+  <img src="https://img.shields.io/badge/RTOS-FreeRTOS-orange" alt="RTOS">
+  <img src="https://img.shields.io/badge/Operation-100%25%20Offline-green" alt="Offline">
+  <img src="https://img.shields.io/badge/Status-Prototype-yellow" alt="Status">
+</p>
+---
  
 ## 📖 Table of Contents
  
@@ -45,6 +45,7 @@ Many people who cannot speak clearly know exactly what they want to say. What th
 Everything runs **on the device**. There is no internet, no cloud, no phone and no machine-learning model.
  
 ---
+
  
 ## ✨ Features
  
@@ -294,8 +295,5 @@ No license has been chosen yet. Add a `LICENSE` file (for example MIT) before al
  
 ---
  
-<div align="center">
-**SilentSpeak: giving everyday needs a voice.**
- 
-</div>
+<p align="center"><b>SilentSpeak: giving everyday needs a voice.</b></p>
  
